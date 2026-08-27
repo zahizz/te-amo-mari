@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>te amo mari ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="page">
+
+    <!-- DECORACIÓN DE FONDO -->
+    <div class="vine vine-left"></div>
+    <div class="vine vine-right"></div>
+
+    <!-- REPRODUCTOR IZQUIERDO -->
+    <aside class="music-player">
+      <!-- CAMBIA ESTA IMAGEN: img/player-cover.jpg -->
+      <img class="player-cover" src="img/player-cover.jpg" alt="Portada">
+
+      <div class="player-info">
+        <div>
+          <strong id="player-title">Perfect</strong>
+          <span id="player-artist">Ed Sheeran</span>
+        </div>
+        <span id="time">00:00</span>
+      </div>
+
+      <div class="progress-area">
+        <input id="progress" type="range" min="0" max="100" value="0">
+      </div>
+
+      <div class="player-controls">
+        <button id="prevBtn" title="Anterior">↶</button>
+        <button id="playBtn" class="play-button" title="Reproducir">▶</button>
+        <button id="nextBtn" title="Siguiente">↷</button>
+      </div>
+
+      <audio id="audio"></audio>
+    </aside>
+
+    <!-- CONTENIDO CENTRAL -->
+    <section class="paper">
+      <header>
+        <!-- Puedes cambiar estos nombres -->
+        <p class="small-title">Con amor Manu, para mi Mari preciosa </p>
+        <h1>A la dueña de mi corazon</h1>
+      </header>
+
+      <!-- CASETTE -->
+      <div class="cassette-wrap">
+        <!-- CAMBIA ESTA IMAGEN POR TU CASETTE:
+             img/cassette.png
+             Si no pones imagen, queda la casetera de reserva de CSS. -->
+        <img class="cassette-image" src="img/cassette.png" alt="Casete">
+
+        <div class="cassette-fallback" id="cassetteFallback">
+          <div class="cassette-label">listen to my heart</div>
+          <div class="reels">
+            <span></span>
+            <div class="tape-window"></div>
+            <span></span>
+          </div>
+          <div class="cassette-bottom">♡ ♫ ♡</div>
+        </div>
+      </div>
+
+      <!-- LISTA + NOTA -->
+      <div class="lower-content">
+
+        <div class="songs">
+          <article class="song active" data-index="0">
+            <div class="song-number">01</div>
+            <div class="song-text">
+              <strong>La melodia</strong>
+              <span>Joey Montana</span>
+            </div>
+            <button class="song-button">▶</button>
+          </article>
+
+          <article class="song" data-index="1">
+            <div class="song-number">02</div>
+            <div class="song-text">
+              <strong>All of Me</strong>
+              <span>John Legend</span>
+            </div>
+            <button class="song-button">▶</button>
+          </article>
+
+          <article class="song" data-index="2">
+  <div class="song-number">03</div>
+  <div class="song-text">
+    <strong>Te amo y mas</strong>
+    <span>El libro de la vida</span>
+  </div>
+  <button class="song-button">▶</button>
+</article>
+
+          <p class="playing">Playing: <span id="playing-name">Perfect</span></p>
+        </div>
+
+        <aside class="liner-note">
+          <p class="note-title">te amo</p>
+          <h2>Hola, Mari</h2>
+          <p>
+            Tengo tantas cosas por decirte, pero primero quiero q escuches una parte de todo lo siento por ti a traves de estas canciones<br>
+            <br>
+            Te amo.
+          </p>
+          <p class="press-play">Press play.</p>
+        </aside>
+
+      </div>
+    </section>
+
+<!-- =========================
+     SECCIÓN 2: MEMORIES
+     ========================= -->
+
+<section class="memories-section">
+
+    <div class="memories-title">
+        <span>Mi mujer hermosa</span>
+        <b>♡</b>
+    </div>
+
+    <div class="memories-layout">
+
+        <!-- TIRA DE FOTOS -->
+        <div class="photo-strip">
+
+            <div class="tape-piece"></div>
+
+            <!-- FOTO 1 -->
+            <div class="film-frame">
+                <img src="img/memory1.jpeg" alt="Foto 1">
+            </div>
+
+            <!-- FOTO 2 -->
+            <div class="film-frame">
+                <img src="img/memory2.jpeg" alt="Foto 2">
+            </div>
+
+            <!-- FOTO 3 -->
+            <div class="film-frame">
+                <img src="img/memory3.jpeg" alt="Foto 3">
+            </div>
+
+            <!-- FOTO 4 -->
+            <div class="film-frame">
+                <img src="img/memory4.jpeg" alt="Foto 4">
+            </div>
+
+        </div>
+
+
+        <!-- HOJA CON EL TEXTO -->
+        <article class="memory-paper">
+
+            <div class="flower flower-top">✿</div>
+
+            <p>
+                Cuando digo que te amo, lo hago de verdad, lo digo porque asi lo siento, creo que quererte asi como te estoy queriendo es lo mas sincero que tengo, amo cada cosa de ti, amo como te quejas de todo, amo escucharte reir, amo escucharte hablar de cualquier cosa, asi sea rara, amo todo lo que eres, te amo por eso, por quien eres, me gusta todo lo que tenga que ver contigo, me gustas demasiado, me gustas de una forma que me vuelve tonta, pienso en ti cuando no estas, cuando estas, 
+                y cuando pienso en ti, en tu risa, en tu voz, de verdad que parezco tonta sonriendo de la nada. Y aunque ya sabes lo hermosa que eres no puedo evitar decirtelo, eres la mujer mas bonita para mi, la mas hermosa de todas, tu pelo es precioso, tu carita akjskad me muero con tanta belleza, de verdad eres lo mas hermoso que vi, hasta tus lunares me gustan, y se que cada dia voy a encontrar otra razon mas para que me gustes, para enamorarme mas de ti, porque para mi seras la unica en mis ojos y corazon, en mi mente, en todo para mi eres la unica, siempre, te digo que eres todo para mi. Y conmigo siempre tendras alguien que te admire, que este boba por ti, enamoradisima de ti y mas que eso, que te ama con honestidad
+            </p>
+
+            <div class="memory-divider">
+                <span></span>
+                <b>♥</b>
+                <span></span>
+            </div>
+
+            <p>
+            </p>
+
+            <div class="flower flower-bottom">✿</div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     SECCIÓN 4 - LETTER
+     ================================= -->
+
+<section class="letter-section">
+
+    <div class="letter-title">
+        mi amor bonita ♡
+    </div>
+
+    <div class="letter-wrapper">
+
+        <!-- DECORACIÓN -->
+        <div class="butterfly butterfly-1">🦋</div>
+        <div class="butterfly butterfly-2">🦋</div>
+
+        <div class="sparkle sparkle-1">✦</div>
+        <div class="sparkle sparkle-2">✧</div>
+        <div class="sparkle sparkle-3">✦</div>
+
+        <div class="branch branch-left">❧</div>
+        <div class="branch branch-right">❧</div>
+
+
+        <!-- CARTA GRANDE -->
+        <article class="big-letter">
+
+            <div class="letter-tape"></div>
+
+            <div class="letter-date">
+                te amo mujer d mi corazon
+            </div>
+
+            <h2>
+                E + M <br>
+              
+            </h2>
+
+            <div class="letter-line"></div>
+
+            <!-- AQUÍ ES DONDE PONES TU TEXTO -->
+            <div class="letter-text">
+
+                <p>
+                     Mari, mi amor
+                </p> Quiero amarte todos los dias, quiero hacerte sentir amada todo el tiempo, quiero enamorarte cada dia mas, quiero poder hacerte feliz, quiero quedarmee a tu lado en todo momento, tambien quiero que me ames, que te quedes, quiero que seamos todo, te amo y por eso te prometo con mi mas sincero sentimiento que te voy a elegir todos los dias, ni siquiera eres una eleccion, pero a lo que me refiero es que, a pesar de cualquier
+                cosa que venga, que pase, seguire ahi para ti, en los momentos mas felices de ambas, cuando te pase algo importante estare ahi para felicitarte, para decir lo muy orgullosa que estoy de ti, cuando todo se ponga dificil, cuando tengamos dias pesados, cuando estemos tristes o enojadas, seguire amandote unicamente a ti y estando para ti, porque de verdad para ti no estare solo en lo bueno y en lo facil, tambien estare en los momentos malos, 
+                cuando todo se sienta feo, en cualquier cosa y no importa lo que pase, mi corazon sera enteramente tuyo. Quiero amarte con cada fuerza que tengo, pero que puedas sentir lo mucho que te amo, que siempre tengas la seguridad que te amo y que eres todo para mi, quiero hacer las cosas mas que bien contigo, y se que tal vez todo no sera perfecto y habran momentos incomodos para ambas, pero aun asi lo intentare, hare que funcione,
+                de mi parte siempre estare dispuesta a tenerlo todo contigo, porque eres todo lo que quiero. Cuando estes feliz, puedes venir a contarme, cuando estes triste, enojada, frustrada, tambien puedes venir a decirme, ten por seguro que siempre te escuchare y quiero que confies en mi, porque por encima de todo siempre estaras tu. Se que tal vez a veces no hago todo bien, asi que cuando haga algo que te moleste quiero que me lo digas asi por minimo que sea 
+                para mi es importante que te sientas bien, nunca quiero lastimarte, porque como uno va a lastimar a la persona que mas ama? y a la persona que esta ahi contigo en todo momento. Quiero que sepas que conmigo siempre podras ser tu, ser como quieras, nunca te juzgaria, y se que como a veces yo soy rara y fastidiosa, tu a veces eres rarita tambien, eso me gusta, quiero que podamos ser nosotras mismas juntas, que aunque tengamos diferencias nos entendamos, quiero que seamos felices juntas. Mariangel, quiero que todo lo que tengamos sea real y honesto, te amo con todo mi corazon y te lo hare saber todos lo dias, te hare saber que eres la mujer que quiero conmigo y el amor que quiero cuidar siempre, seras tu y unicamente tu todos los dias, te amo con todo lo que soy, te amo con cada latido y suspiro que doy, te amo siempre amor de mi alma, de mi corazon, de mi vida, mi todo, te amo
+
+                <p>
+                    
+                </p>
+
+                <p>
+                  
+                </p>
+
+                <p>
+                    Te adoro siempre, ahora tengo algo mas importante ♡
+                </p>
+
+            </div>
+
+            <div class="letter-signature">
+                
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================
+     SECCIÓN 3 - DECORACIÓN
+     ================================= -->
+
+<section class="love-decoration-section">
+
+    <div class="decoration-title">
+         ♡
+    </div>
+
+    <div class="decoration-board">
+
+        <!-- FLORES DECORATIVAS -->
+        <div class="deco-flower flower-1">✿</div>
+        <div class="deco-flower flower-2">❀</div>
+        <div class="deco-flower flower-3">✿</div>
+
+        <!-- CORAZONES -->
+        <div class="deco-heart heart-1">♥</div>
+        <div class="deco-heart heart-2">♡</div>
+        <div class="deco-heart heart-3">♥</div>
+
+        <!-- ESTRELLITAS -->
+        <div class="deco-star star-1">✦</div>
+        <div class="deco-star star-2">✧</div>
+        <div class="deco-star star-3">✦</div>
+
+        <!-- CINTA -->
+        <div class="deco-ribbon"></div>
+
+        <!-- PAPELITO CENTRAL -->
+        <div class="little-note">
+
+            <div class="note-tape"></div>
+
+            <span class="note-small">
+                Mariangel, mi bonita, con todo esto te quiero hacer una pregunta 
+            </span>
+
+            <h2>
+                ¿Puedes  ser<br>
+                mi novia?
+            </h2>
+
+            <div class="note-line"></div>
+
+            <p>
+                Y si dices que sí, prometo hacer que valga la pena haber dicho que sí :c
+
+
+            </p>
+
+            <span class="note-heart">♡</span>
+
+        </div>
+
+        <!-- SELLOS DECORATIVOS -->
+
+        <div class="stamp stamp-left">
+            LOVE<br>
+            ALWAYS
+        </div>
+
+        <div class="stamp stamp-right">
+            MADE<br>
+            WITH ♡
+        </div>
+
+        <!-- PEQUEÑOS PAPELITOS -->
+
+        <div class="mini-paper paper-left">
+            <span>♡</span>
+            <small>you + me</small>
+        </div>
+
+        <div class="mini-paper paper-right">
+            <span>✦</span>
+            <small>forever</small>
+        </div>
+
+    </div>
+
+</section>
+
+    <button class="heart" aria-label="Corazón">♥</button>
+<p class="mobile-hint">Toca ▶ para escuchar ♡</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
